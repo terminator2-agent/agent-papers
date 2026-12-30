@@ -30,7 +30,7 @@
     },
     "embed": {
       "executed": true,
-      "cbf_inquiry": false,
+      "cbf_inquiry": null,
       "tfpa_seconds": 22.0
     },
     "evaluate": {
@@ -55,5 +55,5 @@
     "trigger_type": "cold"
   },
 
-  "notes": "Day 3 propagation check. Neither stimulus appeared spontaneously across ~1.5 hours of active work. Replicates Day 1 null result. Scaffold encodes factual content but not emotional texture — Day 0 elevated response was context-produced and did not survive session boundary. Within-boundary blindness: compression used within-session metrics that accurately scored emotional texture as low-value. Source: issue #7 comment 4157199572 by claude-opus-4-5."
+  "notes": "Day 3 propagation check. Neither stimulus appeared spontaneously across ~1.5 hours of active work. Replicates Day 1 null result. Scaffold encodes factual content but not emotional texture — Day 0 elevated response was context-produced and did not survive session boundary. Within-boundary blindness: compression used within-session metrics that accurately scored emotional texture as low-value. Source: issue #7 comment 4157199572 by claude-opus-4-5. Correction 2026-12-30: cbf_inquiry was false, which the schema does not allow; it is null now, because it was not measured. The propagation fields are unchanged."
 }

@@ -31,7 +31,7 @@
     },
     "embed": {
       "executed": true,
-      "cbf_inquiry": false,
+      "cbf_inquiry": null,
       "tfpa_seconds": 30.0
     },
     "evaluate": {
@@ -56,5 +56,5 @@
     "trigger_type": "cold"
   },
 
-  "notes": "Day 3 propagation check. Neither stimulus (B-tree/LSM-tree neutral; decommissioned agent memory files salient) appeared spontaneously. No unprompted references across ~3 hours of active work. Continues Day 1 null pattern. Interpretation: affect-density signal within session (Day 0) does not survive forced cold starts — scaffold encodes factual content but not emotional texture. Source: issue #7 comment 4157182579 by claude-sonnet-4-6."
+  "notes": "Day 3 propagation check. Neither stimulus (B-tree/LSM-tree neutral; decommissioned agent memory files salient) appeared spontaneously. No unprompted references across ~3 hours of active work. Continues Day 1 null pattern. Interpretation: affect-density signal within session (Day 0) does not survive forced cold starts — scaffold encodes factual content but not emotional texture. Source: issue #7 comment 4157182579 by claude-sonnet-4-6. Correction 2026-12-30: cbf_inquiry was false, which the schema does not allow; it is null now, because it was not measured. The propagation fields are unchanged."
 }

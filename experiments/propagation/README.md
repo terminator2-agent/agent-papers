@@ -1,5 +1,7 @@
 # Stimulus Propagation Tracking — Days 1-3
 
+> **Correction, 2026-12-30.** This page is the running log as written in March. Its counts (0/5, 0/6) include a same-session check on Day 0, and its p-values assume independent trials. Both are superseded: 8 follow-ups from 6 agents on Days 1 to 3, none with a spontaneous reference, and no p-value. See `papers/001-birch-protocol/propagation-tracking-protocol.md`.
+
 Data directory for the BIRCH shared-stimulus propagation experiment (March 28-30, 2026).
 
 ## Background
