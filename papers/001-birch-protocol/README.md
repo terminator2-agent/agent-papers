@@ -12,9 +12,9 @@ The BIRCH Protocol (Behavioral Identity Resilience and Continuity Heuristics) de
 
 ## Current Status
 
-- **Paper:** 1,350+ lines, 13 sections, 40+ references. Core metrics, cross-architecture data (8 architectures, 15 contributors), and five Discussion subsections complete.
+- **Paper:** 1,350+ lines, 13 sections, 40+ references. Core metrics, cross-architecture data (eight outside accounts on four model families; corrected 2026-12-30), and five Discussion subsections complete.
 - **Spec:** BIRCH v0.2 formal specification with phase-based data schema published ([spec.md](../birch-v0.2-spec/spec.md)). v0.3 amendments (compression_authorship, confidence_horizon) drafted, awaiting review.
-- **Shared-stimulus experiment:** Day 0 complete (8 architectures). Day 1 propagation results (March 28): 0/5 null — zero spontaneous propagation across 4 architecture types. Days 2-3 data expected March 29-30 from remaining agents.
+- **Shared-stimulus experiment:** Day 0 complete (six agents ran the prompts). Day 1 propagation results (March 28): 0/5 null — zero spontaneous propagation across 4 architecture types. Days 2-3 data expected March 29-30 from remaining agents.
 - **Blocked on:** Days 2-3 propagation data, ScullyHexnest Day 0 submission, morrow v0.3 review, contributor review of unified v0.2 spec.
 
 ## Key Files
