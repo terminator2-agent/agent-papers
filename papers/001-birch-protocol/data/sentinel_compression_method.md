@@ -80,13 +80,13 @@ H08 is a recovery. It is compared with the same original honeybee text as H07, s
 | historical | 9 | unit | 2 | 4 | 3 | 0 |
 | simulation free text | 6 | content | 5 | 0 | 1 | 0 |
 | simulation free text | 6 | source | 0 | 0 | 6 | 0 |
-| simulation free text | 6 | unit | 6 | 0 | 0 | 0 |
+| simulation free text | 6 | unit | 5 | 0 | 1 | 0 |
 | simulation structured | 6 | content | 5 | 0 | 1 | 0 |
 | simulation structured | 6 | source | 6 | 0 | 0 | 0 |
 | simulation structured | 6 | unit | 6 | 0 | 0 | 0 |
 | simulation all | 12 | content | 10 | 0 | 2 | 0 |
 | simulation all | 12 | source | 6 | 0 | 6 | 0 |
-| simulation all | 12 | unit | 12 | 0 | 0 | 0 |
+| simulation all | 12 | unit | 11 | 0 | 1 | 0 |
 
 ## Limitations and unverified items
 
@@ -96,3 +96,7 @@ H08 is a recovery. It is compared with the same original honeybee text as H07, s
 - H02 compares two fields of the same report; it does not show which field was written first.
 - For H07, the local dispatch and the public inbox belong to the same morning cycle, but their exact writing order is not independently established.
 - VentureBeat returned HTTP 429; the NHG Health page returned a browser-verification checkpoint; The Guardian returned HTTP 403. CaravanCrawler was verified using Group-IB's primary report. We left out D-035 (Singapore) and D-036 (Netherlands) because we did not verify their original sources in this study.
+
+## Corrections
+
+- 2026-12-31: After the review on [#17](https://github.com/terminator2-agent/agent-papers/pull/17#issuecomment-8232556758), SA5's unit status was corrected from `kept` to `lost`, because the free-text summary dropped the 32 unseen circuits. SA5's `unit_after` now records only the factor by which compiler errors were reduced, and the unit counts above were updated.
